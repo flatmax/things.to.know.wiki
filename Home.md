@@ -1,3 +1,3 @@
 # Things to know
 
-[buildroot package finding](Finding and enabling packages in buildroot)
+[Finding and enabling packages in buildroot external repos](buildrootExternalAddPackages)
